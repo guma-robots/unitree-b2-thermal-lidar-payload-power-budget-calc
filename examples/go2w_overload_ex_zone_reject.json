@@ -1,0 +1,32 @@
+{
+  "stack_id": "go2w_overload_ex_zone_reject",
+  "platform": "go2_w",
+  "zone_class": "zone_1",
+  "outdoor_weather_exposed": true,
+  "battery_reserve_pct": 15.0,
+  "dcdc_efficiency_pct": 85.0,
+  "min_required_runtime_hours": 2.0,
+  "payload_quote_mode": "custom_quote_only",
+  "modules": [
+    {
+      "name": "unsealed_ptz_gimbal",
+      "mass_kg": 6.5,
+      "x_offset_mm": 160.0,
+      "rail_voltage": 24,
+      "watts": 90.0,
+      "ip_rating": 54,
+      "pricing_mode": "custom_quote_only",
+      "unit_price_usd": null
+    },
+    {
+      "name": "heavy_5g_edge_box",
+      "mass_kg": 3.5,
+      "x_offset_mm": 90.0,
+      "rail_voltage": 48,
+      "watts": 55.0,
+      "ip_rating": 65,
+      "pricing_mode": "custom_quote_only",
+      "unit_price_usd": null
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "stack_id": "b2w_substation_thermal_mid360_pass_2026",
+  "platform": "b2_w",
+  "zone_class": "substation_non_ex",
+  "outdoor_weather_exposed": true,
+  "battery_reserve_pct": 15.0,
+  "dcdc_efficiency_pct": 88.0,
+  "min_required_runtime_hours": 2.0,
+  "payload_quote_mode": "user_quote",
+  "modules": [
+    {
+      "name": "dual_eo_ir_thermal_gimbal",
+      "mass_kg": 4.2,
+      "x_offset_mm": 120.0,
+      "rail_voltage": 24,
+      "watts": 38.0,
+      "ip_rating": 66,
+      "pricing_mode": "user_quote",
+      "unit_price_usd": 1000.0
+    },
+    {
+      "name": "livox_mid360_mast",
+      "mass_kg": 0.9,
+      "x_offset_mm": -80.0,
+      "rail_voltage": 24,
+      "watts": 9.5,
+      "ip_rating": 67,
+      "pricing_mode": "user_quote",
+      "unit_price_usd": 1000.0
+    },
+    {
+      "name": "industrial_5g_cpe_edge_box",
+      "mass_kg": 2.1,
+      "x_offset_mm": -140.0,
+      "rail_voltage": 48,
+      "watts": 28.0,
+      "ip_rating": 65,
+      "pricing_mode": "user_quote",
+      "unit_price_usd": 1000.0
+    }
+  ]
+}

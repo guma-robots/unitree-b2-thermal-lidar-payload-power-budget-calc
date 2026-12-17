@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unitree B2 &amp; Go2-W Thermal/LiDAR Payload Power Budget Calculator</title>
+  <meta name="description" content="Zero-dependency Python top-deck payload weight, CoG shift, 24V/48V aux power budget, runtime derating, and IP67 vs B2-Ex validator for Unitree B2, B2-W, and Go2-W." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 880px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #111827; }
+    code, pre { background: #f3f4f6; border-radius: 6px; padding: 2px 6px; font-size: 0.92em; }
+    pre { padding: 14px; overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; margin: 18px 0; }
+    th, td { border: 1px solid #d1d5db; padding: 8px 10px; text-align: left; }
+    th { background: #f9fafb; }
+    .links a { margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Unitree B2 / B2-W / Go2-W Payload &amp; Power Budget Calculator</h1>
+  <p>Offline zero-dependency Python 3.9+ validator for dual EO/IR thermal gimbal + <code>Livox Mid-360</code> + 5G CPE payload mass, CoG offset, <code>24V / 48V</code> rail budgets, runtime derating, and strict <code>IP67</code> vs certified <code>B2-Ex</code> zone blocking.</p>
+  <p class="links">
+    <a href="https://github.com/guma-robots/unitree-b2-thermal-lidar-payload-power-budget-calc">GitHub Repository</a>
+    <a href="https://www.lllrobots.com/?utm_source=github_pages&utm_medium=docs&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc">GUMA Robots</a>
+    <a href="https://goomrobot.com/?utm_source=github_pages&utm_medium=docs&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc">GoOM Robot</a>
+    <a href="https://robotandpet.com/?utm_source=github_pages&utm_medium=docs&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc">JiFuBao Pre-Owned 48-Pt Check</a>
+  </p>
+  <h2>Core Payload &amp; Power Gates</h2>
+  <table>
+    <tr><th>Gate</th><th>Envelope</th><th>Outcome</th></tr>
+    <tr><td>IP67 vs B2-Ex</td><td><code>zone_1 / zone_2 / atex_ex</code> vs <code>b2 / b2_w / go2_w</code></td><td>Standard <code>IP67</code> fails closed (<code>REJECT</code>)</td></tr>
+    <tr><td>Mass &amp; CoG</td><td><code>B2/B2-W &lt;=40 kg</code>, <code>Go2-W &lt;=8 kg</code>, CoG offset</td><td>Overweight or off-center mounts raise <code>REJECT</code></td></tr>
+    <tr><td>24V/48V Aux &amp; IP</td><td>DC-DC rail watts, outdoor <code>&gt;=IP65</code>, runtime target</td><td>Rail overload or under-target runtime raises <code>REJECT</code></td></tr>
+  </table>
+  <h2>Run Locally</h2>
+  <pre>PYTHONPATH=src python3 -m unitree_payload_calc.cli demo
+PYTHONPATH=src python3 -m unitree_payload_calc.cli audit examples/b2_thermal_mid360_cpe_pass.json --json</pre>
+</body>
+</html>

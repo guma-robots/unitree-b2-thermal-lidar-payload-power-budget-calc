@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-b2-thermal-lidar-payload-power-budget-calc"
+version = "1.0.0"
+description = "Zero-dependency Python top-deck payload weight, CoG shift, 24V/48V aux power budget, runtime derating & IP67 vs B2-Ex validator for Unitree B2/B2-W/Go2-W"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "GUMA Robots Engineering", email = "opensource@lllrobots.com" }]
+keywords = ["unitree", "unitree-b2", "unitree-b2-w", "go2-w", "thermal-gimbal", "livox-mid360", "payload-budget", "ip67", "atex-ex", "python"]
+
+[project.scripts]
+unitree-payload-calc = "unitree_payload_calc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

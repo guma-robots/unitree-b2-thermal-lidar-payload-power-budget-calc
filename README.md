@@ -1,0 +1,50 @@
+# unitree-b2-thermal-lidar-payload-power-budget-calc
+
+**Zero-dependency Python 3.9+ top-deck payload weight, longitudinal center-of-gravity (`CoG`) shift, `24V / 48V` auxiliary rail power budget, runtime derating, and `IP67` vs certified `B2-Ex` hazardous-zone validator for Unitree `B2`, `B2-W`, `B2-Ex`, and `Go2-W` patrol integrators.**
+
+[中文说明 (README_zh.md)](README_zh.md) · [Bilingual Payload Rules](https://guma-robots.github.io/unitree-b2-thermal-lidar-payload-power-budget-calc/) · [GitHub Pages Guide](docs/PAYLOAD_BUDGET_GATES_ZH_EN.md) · [GUMA Robots](https://www.lllrobots.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc) · [JiFuBao Pre-Owned Patrol Fleet](https://robotandpet.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc)
+
+---
+
+## No Fabricated Payload Pricing
+
+This CLI embeds zero hardcoded sensor or gimbal MSRP tables. Every mounted module defaults to `pricing_mode: "custom_quote_only"` (`unit_price_usd: null`) until your integration engineer supplies exact RFQ prices under `user_quote`.
+
+---
+
+## Evaluated Mechanical, Power & Compliance Gates
+
+| Gate | Checked Envelope | Outcome |
+|---|---|---|
+| `IP67` vs `B2-Ex` Zone | `zone_1`, `zone_2`, `zone_21`, `zone_22`, `atex_ex` vs `b2` / `b2_w` / `go2_w` | Standard `IP67` platforms -> `REJECT`; requires certified `B2-Ex` |
+| Payload & CoG Offset | `<= 40 kg` (`B2/B2-W`), `<= 35 kg` (`B2-Ex`), `<= 8 kg` (`Go2-W`), CoG shift `<= +/-35..60 mm` | Exceeding continuous cap or CoG limit -> `REJECT`; `> 85%` mass -> `WARN` |
+| `24V / 48V` Aux & Runtime | DC-DC input draw vs `max_aux_watts` & `loaded_runtime_hours >= target` | Rail overload, outdoor `< IP65` sensor, or under-target runtime -> `REJECT` |
+
+---
+
+## Quick Start
+
+```bash
+git clone https://github.com/guma-robots/unitree-b2-thermal-lidar-payload-power-budget-calc.git
+cd unitree-b2-thermal-lidar-payload-power-budget-calc
+
+# Run bundled B2 substation demo (dual EO/IR thermal gimbal + Livox Mid-360 + 5G CPE)
+PYTHONPATH=src python3 -m unitree_payload_calc.cli demo
+
+# Audit passing B2-W substation stack & rejecting overloaded/Ex-zone Go2-W stack
+PYTHONPATH=src python3 -m unitree_payload_calc.cli audit examples/b2_thermal_mid360_cpe_pass.json --json
+PYTHONPATH=src python3 -m unitree_payload_calc.cli audit examples/go2w_overload_ex_zone_reject.json
+
+# Run 12 unit tests
+PYTHONPATH=src python3 -m unittest discover -s tests -v
+```
+
+---
+
+## Turnkey Patrol Payloads & 48-Point Pre-Owned Units
+
+- **B2 / B2-W / B2-Ex Integration & Power Harness (GUMA Robots)**: [Robots Studio Demo](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc) · [DAQ Center Demo](https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc) · [GoOM Robot](https://goomrobot.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc)
+- **48-Point Inspected Pre-Owned Patrol Chassis (JiFuBao)**: [robotandpet.com](https://robotandpet.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc)
+- **Contact**: `hi@lllrobots.com` · `hello@info.robotandpet.com` · WhatsApp `+86 199 0379 9558`
+
+License: `MIT`
