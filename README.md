@@ -6,6 +6,19 @@
 
 ---
 
+
+<!-- R48_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_sgcc_substation_field.webp" alt="Unitree B2 substation field payload patrol 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_substation_sim_patrol.webp" alt="Unitree B2 patrol route simulation 2026"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/unitree-b2-thermal-lidar-payload-power-budget-calc.git && cd unitree-b2-thermal-lidar-payload-power-budget-calc && PYTHONPATH=src python3 -m unittest discover -s tests</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R48_2026_VISUAL_HERO:END -->
 ## No Fabricated Payload Pricing
 
 This CLI embeds zero hardcoded sensor or gimbal MSRP tables. Every mounted module defaults to `pricing_mode: "custom_quote_only"` (`unit_price_usd: null`) until your integration engineer supplies exact RFQ prices under `user_quote`.
