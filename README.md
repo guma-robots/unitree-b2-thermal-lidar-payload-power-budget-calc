@@ -1,5 +1,11 @@
 # unitree-b2-thermal-lidar-payload-power-budget-calc
 
+<!-- JIFUBAO_TOP_DESK:START -->
+> **Overseas New Unitree / Event Rental (EXW-DDP, custom quote · `400-160-6010`)**: [**Wholesale Quote**](https://www.lllrobots.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc) | [**Event Rental**](https://www.lllrobots.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc) *(H1-2/H2/H2-X for research & static display only; stage choreography uses G1/R1)*
+> **48-Pt Inspected Used Unitree Export (`400-110-1606`)**: [**JiFuBao (`robotandpet.com`)**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc) — live Shanghai bench-test video & battery health logs
+> **Custom Enterprise Dev & Shanghai Tech Tour**: [**B2 Substation & Security Patrol Dev (IP67; Ex zones require B2-Ex)**](https://www.lllrobots.com/solutions/power-grid-substation-inspection.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc) | [**Book Shanghai Showroom / Overseas Tech Tour**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc)
+<!-- JIFUBAO_TOP_DESK:END -->
+
 **Zero-dependency Python 3.9+ top-deck payload weight, longitudinal center-of-gravity (`CoG`) shift, `24V / 48V` auxiliary rail power budget, runtime derating, and `IP67` vs certified `B2-Ex` hazardous-zone validator for Unitree `B2`, `B2-W`, `B2-Ex`, and `Go2-W` patrol integrators.**
 
 [中文说明 (README_zh.md)](README_zh.md) · [Bilingual Payload Rules](https://guma-robots.github.io/unitree-b2-thermal-lidar-payload-power-budget-calc/) · [GitHub Pages Guide](docs/PAYLOAD_BUDGET_GATES_ZH_EN.md) · [GUMA Robots](https://www.lllrobots.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc) · [JiFuBao Pre-Owned Patrol Fleet](https://robotandpet.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-b2-thermal-lidar-payload-power-budget-calc)
